@@ -10,7 +10,7 @@ import Ajv from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const RAW = 'https://raw.githubusercontent.com/giles-code/Lunis-Insights/main/';
+const RAW = 'https://raw.githubusercontent.com/Lunis-Partners/Lunis-Insights/main/';
 const CHECK_ONLY = process.argv.includes('--check');
 
 const taxonomy = JSON.parse(fs.readFileSync(path.join(ROOT, 'taxonomy.json'), 'utf8'));

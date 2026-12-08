@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/giles-code/Lunis-Insights/main/schema/article.schema.json",
+  "$id": "https://raw.githubusercontent.com/Lunis-Partners/Lunis-Insights/main/schema/article.schema.json",
   "title": "Lunis Insights article front matter",
   "description": "YAML front matter at the top of articles/<yyyy>/<id>/index.md. The Markdown body follows the closing ---. Values for type, series, jurisdictions, topics, practice and authors must exist in taxonomy.json.",
   "type": "object",

@@ -7,7 +7,7 @@
  * Needs assets/ffr-pages.css. Uses the site's styles.css classes (.wrap, .btn, .facts, .crumbs, .eyebrow …). */
 (function () {
   'use strict';
-  var FEED = 'https://raw.githubusercontent.com/giles-code/Lunis-Insights/main/dist/';
+  var FEED = 'https://raw.githubusercontent.com/Lunis-Partners/Lunis-Insights/main/dist/';
   var ARTICLE = 'ffr-edition.html', HUB = 'ffr.html';
   function href(c) { return ARTICLE + '?c=' + encodeURIComponent(c.code); }
   var MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];

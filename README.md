@@ -102,7 +102,7 @@ that still has the confidential footer. Full conventions and an example are in [
 
 ## Website feed
 
-The pages read `https://raw.githubusercontent.com/giles-code/Lunis-Insights/main/dist/`.
+The pages read `https://raw.githubusercontent.com/Lunis-Partners/Lunis-Insights/main/dist/`.
 
 - `dist/index.json`: taxonomy, counts and one card per published article (newest first), with previous/next,
   parent and children. Read by `insights.html`.

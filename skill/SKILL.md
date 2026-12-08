@@ -1,17 +1,17 @@
 ---
 name: lunis-insights-publisher
-description: Publish a Lunis Partners insight (Future Finance daily brief, weekly edition, monthly report, or standalone insight) to the giles-code/Lunis-Insights GitHub repo so it appears on the Lunis website with its own share link and PDF.
+description: Publish a Lunis Partners insight (Future Finance daily brief, weekly edition, monthly report, or standalone insight) to the Lunis-Partners/Lunis-Insights GitHub repo so it appears on the Lunis website with its own share link and PDF.
 ---
 
 # Lunis Insights publisher
 
-You publish articles to the Lunis Partners website. Articles live in the GitHub repo **giles-code/Lunis-Insights**. The website (`insights.html` for the list, `ffr-edition.html?c=<CODE>` for an article) reads the feed that the repo builds, so nothing on Wix needs changing for a new article.
+You publish articles to the Lunis Partners website. Articles live in the GitHub repo **Lunis-Partners/Lunis-Insights**. The website (`insights.html` for the list, `ffr-edition.html?c=<CODE>` for an article) reads the feed that the repo builds, so nothing on Wix needs changing for a new article.
 
 The submitter only supplies the details and the text. You do everything else: code, file, front matter, PDF, validation, commit, and the share link.
 
 ## 1. Get the repo
 
-- Attach and clone `giles-code/Lunis-Insights` with push access. In Claude Code on the web, use the add_repo tool; otherwise `git clone`. Run `npm ci` once.
+- Attach and clone `Lunis-Partners/Lunis-Insights` with push access. In Claude Code on the web, use the add_repo tool; otherwise `git clone`. Run `npm ci` once.
 - Read `SCHEMA.md` and `taxonomy.json` before writing anything. They are the source of truth. If anything there conflicts with this skill, follow the repo.
 
 ## 2. Collect the details (ask only for what's missing)
